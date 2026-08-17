@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pet Care Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">🐾 Pet Care Tracker</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#add-pet">Add Pet</a>
+        <a href="#care">Care</a>
+    </nav>
+
+</header>
+
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+
+    <div>
+
+        <h1>Take Better Care of Your Pets 🐶🐱</h1>
+
+        <p>
+            Manage your pet's details, feeding,
+            medicines and appointments in one place.
+        </p>
+
+        <a href="#add-pet" class="hero-button">
+            Add Your Pet
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ADD PET -->
+
+<section class="section" id="add-pet">
+
+    <h2>🐾 Add Pet</h2>
+
+    <div class="form-box">
+
+        <label>Pet Name</label>
+
+        <input type="text" id="petName" placeholder="Enter pet name">
+
+
+        <label>Pet Type</label>
+
+        <select id="petType">
+
+            <option value="">Select type</option>
+            <option value="Dog">🐶 Dog</option>
+            <option value="Cat">🐱 Cat</option>
+            <option value="Bird">🐦 Bird</option>
+            <option value="Rabbit">🐰 Rabbit</option>
+
+        </select>
+
+
+        <label>Breed</label>
+
+        <input type="text" id="breed" placeholder="Enter breed">
+
+
+        <label>Age</label>
+
+        <input type="number" id="age" placeholder="Enter age">
+
+
+        <button onclick="addPet()">➕ Add Pet</button>
+
+    </div>
+
+</section>
+
+
+<!-- MY PETS -->
+
+<section class="pets-section">
+
+    <h2>🐾 My Pets</h2>
+
+    <div id="petList" class="cards">
+
+        <p>No pets added yet.</p>
+
+    </div>
+
+</section>
+
+
+<!-- CARE -->
+
+<section class="section" id="care">
+
+    <h2>❤️ Pet Care Tracker</h2>
+
+    <div class="care-container">
+
+
+        <!-- FEEDING -->
+
+        <div class="care-box">
+
+            <h3>🍖 Feeding</h3>
+
+            <input
+                type="text"
+                id="feedingPet"
+                placeholder="Pet name"
+            >
+
+            <input
+                type="time"
+                id="feedingTime"
+            >
+
+            <input
+                type="text"
+                id="food"
+                placeholder="Food"
+            >
+
+            <button onclick="addFeeding()">
+                Add Feeding
+            </button>
+
+            <div id="feedingList"></div>
+
+        </div>
+
+
+        <!-- MEDICINE -->
+
+        <div class="care-box">
+
+            <h3>💊 Medicine</h3>
+
+            <input
+                type="text"
+                id="medicinePet"
+                placeholder="Pet name"
+            >
+
+            <input
+                type="text"
+                id="medicine"
+                placeholder="Medicine name"
+            >
+
+            <input
+                type="date"
+                id="medicineDate"
+            >
+
+            <button onclick="addMedicine()">
+                Add Medicine
+            </button>
+
+            <div id="medicineList"></div>
+
+        </div>
+
+
+        <!-- APPOINTMENT -->
+
+        <div class="care-box">
+
+            <h3>📅 Vet Appointment</h3>
+
+            <input
+                type="text"
+                id="appointmentPet"
+                placeholder="Pet name"
+            >
+
+            <input
+                type="date"
+                id="appointmentDate"
+            >
+
+            <input
+                type="time"
+                id="appointmentTime"
+            >
+
+            <button onclick="addAppointment()">
+                Add Appointment
+            </button>
+
+            <div id="appointmentList"></div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+    <p>© 2026 Pet Care Tracker</p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
